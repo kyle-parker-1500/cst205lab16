@@ -1,0 +1,20 @@
+<!doctype <!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Random</title>
+    <!-- <link href="css/style.css" rel="stylesheet"> -->
+    {{ bootstrap.load_css() }}
+  </head>
+  <body>
+    <a href="{{ url_for('home') }}" >Home</a>
+
+    <br>
+
+    <!-- Task 4 -->
+    <img src="{{ file_path }}" width="500" height="500" alt="it's not working!!!"/>
+
+    {{ bootstrap.load_js() }}
+  </body>
+</html>
